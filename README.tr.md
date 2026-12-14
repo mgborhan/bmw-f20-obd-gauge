@@ -69,7 +69,7 @@ Güncel kasa (v4) iki parçadır: ön gövde ve USB-A tutucusu ile tek parça ar
 
 - İlk baskıda ekran yuvası küçük çıktı, ekranı zorlayınca zarar verdim. Sonraki baskıda yuvayı ölçüye göre büyüttüm ve 0,1 mm toleransla oturdu.
 - Isı sorunu yazılımla çözüldü: hız, WiFi gücü ve AP kapatma.
-- Kapak tırnak yuvaları baskıda dar çıktı, kapak yine de kapanıyor ama sıkı tutmuyor. v4 kasa, v3'ün yeniden tasarımıdır; tırnak oturması, buton pimi (Ø4,0) ve USB-C yuva yüksekliği (±0,5 mm) baskıyla doğrulanmalı.
+- Kapak tırnak yuvaları baskıda dar çıktı, kapak yine de kapanıyor ama sıkı tutmuyor. v4 kasa, v3'ün yeniden tasarımıdır. Basıldı ve yapımcının aracında (kapak tırnağı, buton pimi ve USB-C yuvası dahil) sorunsuz kullanılıyor.
 
 ## Sorumluluk ve sınırlar
 
@@ -97,7 +97,7 @@ Güncel kasa (v4) iki parçadır: ön gövde ve USB-A tutucusu ile tek parça ar
 
 ### Proje durumu
 - Son yazılım (10 tema, açılış ekranı, buton) bilgisayarda derlenip önizlendi ama **gerçek ESP32'de henüz doğrulanmadı**.
-- v4 kasa **baskıyla henüz doğrulanmadı** (kapak tırnağı, buton pimi, USB-C yuva yüksekliği).
+- v4 kasa basıldı ve yapımcının aracında sorunsuz kullanılıyor. Bu tek yazıcı, tek araç ve tek baskı ayarıdır; kendi yazıcında ölçüleri kontrol et ve deneme montajı yap.
 
 ### Sorumluluk ve markalar
 - Bu projenin yapımı, takılması ya da kullanımından veya belge ve koddaki hatalardan doğan araç, adaptör, ekran, diğer ekipman, veri, garanti ya da sigorta kaybı, yaralanma veya başka herhangi bir zarar için yapımcı sorumlu değildir.

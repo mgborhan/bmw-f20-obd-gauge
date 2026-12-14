@@ -6,7 +6,7 @@ STL dosyaları: **Releases → `kasa_v4_STL.zip`**
 - `1_on_govde_v4.stl`: ön gövde (yaklaşık 65 MB)
 - `2_arka_kapak_usb_a_tek_parca_v4.stl`: USB-A tutucusu ile tek parça arka kapak (yaklaşık 52 MB)
 
-Görseller `images/` içinde. **Baskıyla henüz doğrulanmadı:** kapak tırnak oturması, buton pimi (Ø4,0) ve USB-C yuva yüksekliği (±0,5 mm). Eski v3 kasa (üç parça) repo geçmişinde / önceki Release'te.
+Görseller `images/` içinde. **Basıldı ve yapımcının aracında sorunsuz kullanılıyor** (kapak tırnak oturması, buton pimi Ø4,0, USB-C yuva yüksekliği ±0,5 mm). Bu tek yazıcı ve tek araçtır: kendi yazıcı ayarlarınla deneme montajı yap. Eski v3 kasa (üç parça) repo geçmişinde / önceki Release'te.
 
 ## Ana ölçüler
 - Ekran yuvası: Ø38,8 mm, ön çerçeve açıklığı Ø34,0 mm

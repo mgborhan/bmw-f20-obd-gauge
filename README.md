@@ -69,7 +69,7 @@ The current case (v4) has two parts: the front shell and a back cover with the U
 
 - The first print had a display pocket that was too small, and forcing the display damaged it. The next print used a larger pocket and the display fit with about 0.1 mm tolerance.
 - Heat was solved in software: lower clock speed, lower WiFi power and no access point.
-- The back cover latch slots printed too narrow. The cover still closes but does not latch firmly. The v4 case is a redesign of v3 and its latch fit, button pin (Ø4.0) and USB-C slot height (±0.5 mm) still need to be verified by printing.
+- The back cover latch slots printed too narrow. The cover still closes but does not latch firmly. The v4 case is a redesign of v3. It was printed and has been in use in the author's car without problems (latch fit, button pin and USB-C slot included).
 
 ## Disclaimer and limits
 
@@ -97,7 +97,7 @@ The current case (v4) has two parts: the front shell and a back cover with the U
 
 ### Project status
 - The latest firmware (10 themes, boot screen, button) was compiled and previewed on a computer but **has not yet been verified on a real ESP32**.
-- The v4 case has **not yet been verified by printing** (latch fit, button pin, USB-C slot height).
+- The v4 case was printed and is in use in the author's car without problems. This is one printer, one car and one print setup, so measure and test-fit before relying on it for yours.
 
 ### Liability and trademarks
 - The author is not responsible for any damage to your car, the adapter, the display, other equipment, data, warranty or insurance, or for injury or any other loss, caused by building, installing or using this project or by errors in the documentation or code.
