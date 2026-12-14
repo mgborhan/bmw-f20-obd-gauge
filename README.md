@@ -6,6 +6,8 @@ The BMW F20 dashboard has no oil temperature display. This project reads coolant
 
 ![Device running in the car](docs/arac_ici.jpg)
 
+▶ **Demo video:** https://youtu.be/HbCTfbEP7pc (Turkish, no voice-over)
+
 > **Warning:** this is an unofficial hobby project, provided as-is without any warranty. It talks to your car's diagnostic bus, takes power from the car's electrical system and has a display that can distract you while driving. It is **not** a safety device. Everything is at your own risk. Read [Disclaimer and limits](#disclaimer-and-limits) before building or using it.
 
 ## How it works

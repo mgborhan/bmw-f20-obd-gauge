@@ -6,6 +6,8 @@ BMW F20'nin gösterge panelinde yağ sıcaklığı yok. Bu proje, WiFi'li bir EL
 
 ![Araçta çalışan cihaz](docs/arac_ici.jpg)
 
+▶ **Tanıtım videosu:** https://youtu.be/HbCTfbEP7pc
+
 > **Uyarı:** bu, resmi olmayan bir hobi projesidir ve hiçbir garanti verilmeden, olduğu gibi paylaşılır. Aracının tanılama hattıyla konuşur, aracın elektriğinden beslenir ve sürerken dikkatini dağıtabilecek bir ekranı vardır. Bir güvenlik cihazı **değildir**. Her şey kendi sorumluluğundadır. Yapmadan ya da kullanmadan önce [Sorumluluk ve sınırlar](#sorumluluk-ve-sınırlar) bölümünü oku.
 
 ## Nasıl çalışır?
