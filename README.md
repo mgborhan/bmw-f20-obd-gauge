@@ -44,7 +44,8 @@ A push button between **GPIO3 and GND** changes the display: short press = next 
 
 10 gauge themes, a short boot screen showing the text "BMW" (no logo or graphics), red alarm at coolant ≥ 118 °C or oil ≥ 120 °C.
 
-> **Status:** the latest firmware (themes, boot screen, button) was compiled and previewed on a computer but has **not yet been verified on a real ESP32**. Please report any problems you see.
+> **Status:** the firmware (OBD readings, 10 themes, button) and the case were built, installed and have been in use in the author's F20 (N13) without problems. The boot screen shows the text "BMW" (it replaced an earlier logo animation). This is one car with one adapter, so results on other cars, engines or adapters are not guaranteed. Please report any problems you see.
+
 ## Software setup
 
 1. Install the **ESP32 board package** (3.x) in the Arduino IDE and select ESP32C3 Dev Module. Tools → Partition Scheme: **"Huge APP (3MB No OTA/1MB SPIFFS)"** is recommended (the program is smaller since the boot animation was removed, so the default scheme may also fit, not tested).
@@ -96,7 +97,7 @@ The current case (v4) has two parts: the front shell and a back cover with the U
 - Electronics in a closed case warm up. In a hot car in the sun, **PLA can soften and deform**; PETG or ASA is the safer choice for the case. Do not cover the vent slots. The firmware limits heat (80 MHz, low Wi-Fi power) but this has been tested only by the author in one car.
 
 ### Project status
-- The latest firmware (10 themes, boot screen, button) was compiled and previewed on a computer but **has not yet been verified on a real ESP32**.
+- Everything was tested only in the author's single F20 (N13) with one V-Gate adapter. It works there without problems, but other cars, engines, adapters or ESP32 boards are untested.
 - The v4 case was printed and is in use in the author's car without problems. This is one printer, one car and one print setup, so measure and test-fit before relying on it for yours.
 
 ### Liability and trademarks

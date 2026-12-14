@@ -44,7 +44,8 @@ Yağ sıcaklığı sorgusu **N13 motorlu F20'de test edildi**. Başka motor veya
 
 10 gösterge teması, "BMW" yazılı kısa bir açılış ekranı (logo ya da grafik yok), su ≥ 118 °C veya yağ ≥ 120 °C olunca kırmızı alarm.
 
-> **Durum:** son yazılım (temalar, açılış ekranı, buton) bilgisayarda derlenip önizlendi ama **gerçek ESP32'de henüz doğrulanmadı**. Karşılaştığın sorunları lütfen bildir.
+> **Durum:** yazılım (OBD okuması, 10 tema, buton) ve kasa yapıldı, takıldı ve yapımcının F20'sinde (N13) sorunsuz kullanılıyor. Açılış ekranı "BMW" yazısını gösterir (önceki logo animasyonunun yerine geçti). Bu tek araç ve tek adaptördür; başka araç, motor ya da adaptörde sonuç garanti edilmez. Karşılaştığın sorunları lütfen bildir.
+
 ## Yazılım kurulumu
 
 1. Arduino IDE'ye **ESP32 kart paketini** (3.x) kur, kart olarak ESP32C3 Dev Module seç. Tools → Partition Scheme: **"Huge APP (3MB No OTA/1MB SPIFFS)"** önerilir (açılış animasyonu kaldırıldığı için program küçüldü, varsayılan düzen de sığabilir, denenmedi).
@@ -96,7 +97,7 @@ Güncel kasa (v4) iki parçadır: ön gövde ve USB-A tutucusu ile tek parça ar
 - Kapalı kasadaki elektronik ısınır. Güneşte kalan sıcak bir arabada **PLA yumuşayıp şekil bozabilir**; kasa için PETG ya da ASA daha güvenlidir. Havalandırma yarıklarını kapatma. Yazılım ısıyı sınırlar (80 MHz, düşük WiFi gücü) ama bu yalnızca yapımcı tarafından tek bir araçta denendi.
 
 ### Proje durumu
-- Son yazılım (10 tema, açılış ekranı, buton) bilgisayarda derlenip önizlendi ama **gerçek ESP32'de henüz doğrulanmadı**.
+- Her şey yalnızca yapımcının tek F20'sinde (N13) ve tek bir V-Gate adaptörüyle denendi. Orada sorunsuz çalışıyor, ama başka araç, motor, adaptör ya da ESP32 kartları denenmedi.
 - v4 kasa basıldı ve yapımcının aracında sorunsuz kullanılıyor. Bu tek yazıcı, tek araç ve tek baskı ayarıdır; kendi yazıcında ölçüleri kontrol et ve deneme montajı yap.
 
 ### Sorumluluk ve markalar
